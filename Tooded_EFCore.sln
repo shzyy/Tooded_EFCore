@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tooded_EFCore", "Tooded_EFCore\Tooded_EFCore.csproj", "{D9886851-2030-48A7-8EF8-4798CC47833F}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "ToodedInstaller", "ToodedInstaller\ToodedInstaller.vdproj", "{5E7A9633-0AC4-5209-B024-8D5249ABBF91}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D9886851-2030-48A7-8EF8-4798CC47833F} = {D9886851-2030-48A7-8EF8-4798CC47833F}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5E7A9633-0AC4-5209-B024-8D5249ABBF91}.Debug|Any CPU.ActiveCfg = Debug
+		{5E7A9633-0AC4-5209-B024-8D5249ABBF91}.Release|Any CPU.ActiveCfg = Release
+		{D9886851-2030-48A7-8EF8-4798CC47833F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9886851-2030-48A7-8EF8-4798CC47833F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9886851-2030-48A7-8EF8-4798CC47833F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9886851-2030-48A7-8EF8-4798CC47833F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
