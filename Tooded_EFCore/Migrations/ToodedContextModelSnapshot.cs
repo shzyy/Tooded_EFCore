@@ -124,6 +124,285 @@ namespace Tooded_EFCore
                     b.HasData(
                         new
                         {
+                            Id = -168319,
+                            Hind = 5.99m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-168319.jpg",
+                            Toodenimetus = "Apelsinimahl viljalihaga Don Simon 2l"
+                        },
+                        new
+                        {
+                            Id = -812378,
+                            Hind = 0.36m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-812378.jpg",
+                            Toodenimetus = "Mahlajook Rimi multipuuvilja 200ml"
+                        },
+                        new
+                        {
+                            Id = -812630,
+                            Hind = 0.36m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-812630.jpg",
+                            Toodenimetus = "Õunamahlajook Rimi 200ml"
+                        },
+                        new
+                        {
+                            Id = -154924,
+                            Hind = 2.29m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-154924.jpg",
+                            Toodenimetus = "Mahlajook multipuuvilja Aura Fresh 2l"
+                        },
+                        new
+                        {
+                            Id = -103603,
+                            Hind = 1.65m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-103603.jpg",
+                            Toodenimetus = "Ploominektar Aura 1l"
+                        },
+                        new
+                        {
+                            Id = -807931,
+                            Hind = 3.09m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-807931.jpg",
+                            Toodenimetus = "Apelsinimahl 100% Selection by Rimi 1l"
+                        },
+                        new
+                        {
+                            Id = -801009,
+                            Hind = 1.29m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-801009.jpg",
+                            Toodenimetus = "Nektar multi Rimi 1l"
+                        },
+                        new
+                        {
+                            Id = -801015,
+                            Hind = 1.49m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-801015.jpg",
+                            Toodenimetus = "Mahl tomati Rimi 1l"
+                        },
+                        new
+                        {
+                            Id = -803334,
+                            Hind = 1.29m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-803334.jpg",
+                            Toodenimetus = "Mahlajook segumarja Rimi 1l"
+                        },
+                        new
+                        {
+                            Id = -1373691,
+                            Hind = 2.69m,
+                            KategooriaId = 1,
+                            Kogus = 20,
+                            Pilt = "rimi-1373691.jpg",
+                            Toodenimetus = "Granaatõunamahl Rimi 1l"
+                        },
+                        new
+                        {
+                            Id = -974977,
+                            Hind = 8.99m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-974977.jpg",
+                            Toodenimetus = "Mustikad Rimi 400g"
+                        },
+                        new
+                        {
+                            Id = -904820,
+                            Hind = 3.59m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-904820.jpg",
+                            Toodenimetus = "Kultuurmustikad Rimi 125g"
+                        },
+                        new
+                        {
+                            Id = -988086,
+                            Hind = 6.99m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-988086.jpg",
+                            Toodenimetus = "Vaarikad 225g"
+                        },
+                        new
+                        {
+                            Id = -214631,
+                            Hind = 5.99m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-214631.jpg",
+                            Toodenimetus = "Maasikad, 1kl 250g"
+                        },
+                        new
+                        {
+                            Id = -904709,
+                            Hind = 5.99m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-904709.jpg",
+                            Toodenimetus = "Põldmarjad Rimi 125g"
+                        },
+                        new
+                        {
+                            Id = -983556,
+                            Hind = 7.99m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-983556.jpg",
+                            Toodenimetus = "Marja duo mix 250g"
+                        },
+                        new
+                        {
+                            Id = -283380,
+                            Hind = 2.79m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-283380.jpg",
+                            Toodenimetus = "Kiivi Gold pakitud 2kl, 500g"
+                        },
+                        new
+                        {
+                            Id = -298041,
+                            Hind = 3.99m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-298041.jpg",
+                            Toodenimetus = "Mandariin Sinfonia 1kl Rimi 1,5kg"
+                        },
+                        new
+                        {
+                            Id = -970831,
+                            Hind = 2.19m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-970831.jpg",
+                            Toodenimetus = "Sidrun Eureka pakitud 1kl 500g"
+                        },
+                        new
+                        {
+                            Id = -276662,
+                            Hind = 2.39m,
+                            KategooriaId = 2,
+                            Kogus = 20,
+                            Pilt = "rimi-276662.jpg",
+                            Toodenimetus = "Füüsal 100g"
+                        },
+                        new
+                        {
+                            Id = -136680,
+                            Hind = 2.69m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-136680.jpg",
+                            Toodenimetus = "Tume šokolaad 56% Kalev Bitter 100g"
+                        },
+                        new
+                        {
+                            Id = -101019,
+                            Hind = 0.69m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-101019.jpg",
+                            Toodenimetus = "Piimašokolaad Kinder Country 23,5g"
+                        },
+                        new
+                        {
+                            Id = -802407,
+                            Hind = 0.87m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-802407.jpg",
+                            Toodenimetus = "Piimašokolaad Poesia 100g"
+                        },
+                        new
+                        {
+                            Id = -103702,
+                            Hind = 2.49m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-103702.jpg",
+                            Toodenimetus = "Piimašokolaad piimatäidisega Kinder 100g"
+                        },
+                        new
+                        {
+                            Id = -1022158,
+                            Hind = 5.29m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-1022158.jpg",
+                            Toodenimetus = "Piimašokolaad Karl Fazer 180g"
+                        },
+                        new
+                        {
+                            Id = -190766,
+                            Hind = 2.69m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-190766.jpg",
+                            Toodenimetus = "Tume šokolaad 87% Kalev Bitter 100g"
+                        },
+                        new
+                        {
+                            Id = -101376,
+                            Hind = 2.55m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-101376.jpg",
+                            Toodenimetus = "Piimašokolaad Fazer Geisha 100g"
+                        },
+                        new
+                        {
+                            Id = -180214,
+                            Hind = 0.99m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-180214.jpg",
+                            Toodenimetus = "Kakaobatoon piimakreemi Kinder Delice 39g"
+                        },
+                        new
+                        {
+                            Id = -152442,
+                            Hind = 0.99m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-152442.jpg",
+                            Toodenimetus = "Šokolaadibatoon Fazer Geisha 37g"
+                        },
+                        new
+                        {
+                            Id = -132289,
+                            Hind = 1.29m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-132289.jpg",
+                            Toodenimetus = "Valge šokolaad Kinder Bueno 39g"
+                        },
+                        new
+                        {
+                            Id = -129026,
+                            Hind = 2.69m,
+                            KategooriaId = 3,
+                            Kogus = 20,
+                            Pilt = "rimi-129026.jpg",
+                            Toodenimetus = "Piimašokolaad Kalev Anneke 100g"
+                        },
+                        new
+                        {
                             Id = -801004,
                             Hind = 1.29m,
                             KategooriaId = 1,

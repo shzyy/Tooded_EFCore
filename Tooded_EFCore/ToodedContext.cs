@@ -23,7 +23,8 @@ public class ToodedContext : DbContext
             new Kategooria { Id = 1, Kategooria_nimetus = "Joogid" },
             new Kategooria { Id = 2, Kategooria_nimetus = "Puu- ja köögiviljad" },
             new Kategooria { Id = 3, Kategooria_nimetus = "Maiustused" });
-        modelBuilder.Entity<Toode>().HasData(
+        modelBuilder.Entity<Toode>().HasData(RimiLisatooted.UuedTooted());
+        modelBuilder.Entity<Toode>().HasData(   
     new Toode
     {
         Id = -801004,
