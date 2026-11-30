@@ -137,7 +137,7 @@ public partial class ArveForm : Form
         }
         catch (Exception ex)
         {
-            MessageBox.Show("Viga: " + ex.Message);
+            MessageBox.Show("Viga:\n" + ex.GetBaseException().Message);
         }
     }
 }
